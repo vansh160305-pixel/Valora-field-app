@@ -1,0 +1,24 @@
+{
+  "name": "Valora Field Force — Vaibhav Electronics",
+  "short_name": "Valora Field",
+  "description": "Mobile field sales, IndiaMART lead routing, conveyance & owner analytics for Vaibhav Electronics and Trading Company / Valora.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#6d28d9",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
